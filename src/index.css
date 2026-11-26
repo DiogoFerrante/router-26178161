@@ -1,3 +1,97 @@
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --cor-principal: hsl(161, 60%, 35%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+/* ESTRUTURA PRINCIPAL */
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 40px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: var(--cor-principal);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.navbar a.active {
+    border-bottom: 3px solid white;
+    padding-bottom: 5px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+/* GRADE DE PETS */
+
+.grade-pets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* CARD DE CADA PET */
+
+.card-pet {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid var(--cor-principal);
+}
+
+.card-pet h2 {
+    color: var(--cor-principal);
+    margin-bottom: 15px;
+}
+
+.card-pet p {
+    margin-bottom: 10px;
+}
+
 /* PÁGINA DE CADASTRO */
 
 .pagina-cadastro {
@@ -65,4 +159,21 @@
     color: #dc2626;
     font-size: 14px;
     margin-top: 6px;
+}
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+
+@media (max-width: 600px) {
+    .navbar {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .conteudo {
+        padding: 25px 15px;
+    }
+
+    .pagina-cadastro form {
+        padding: 20px;
+    }
 }
