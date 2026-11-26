@@ -1,0 +1,68 @@
+/* PÁGINA DE CADASTRO */
+
+.pagina-cadastro {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.pagina-cadastro h1 {
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+.pagina-cadastro > p {
+    margin-bottom: 25px;
+}
+
+.pagina-cadastro form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.campo input:focus,
+.campo select:focus {
+    outline: 2px solid var(--cor-principal);
+}
+
+.pagina-cadastro button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--cor-principal);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pagina-cadastro button:hover {
+    opacity: 0.9;
+}
+
+.mensagem-erro {
+    color: #dc2626;
+    font-size: 14px;
+    margin-top: 6px;
+}
