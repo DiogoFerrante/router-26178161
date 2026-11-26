@@ -68,10 +68,12 @@ Cor escolhida: hsl(161, 60%, 35%).
 
 - Página inicial com quantidade de pets cadastrados.
 - Cadastro de novos pets.
+- Validação dos campos obrigatórios.
 - Validação da idade maior que zero.
 - Seleção da espécie do animal.
 - Visualização dos pets em cards.
 - Navegação entre páginas com React Router.
+- Navbar com quantidade de pets cadastrados.
 - Página de erro para rotas inexistentes.
 
 ## Estrutura do projeto
@@ -90,6 +92,7 @@ src/
 ├── index.css
 └── main.jsx
 
+
 Rotas
 Rota	Descrição
 /	Página inicial
@@ -97,6 +100,14 @@ Rota	Descrição
 /pets	Visualização dos pets
 *	Página não encontrada
 
+Testes realizados
+- Acesso à página inicial.
+- Navegação entre as quatro rotas.
+- Cadastro de novos pets.
+- Validação de campos obrigatórios.
+- Validação da idade maior que zero.
+- Exibição dos pets cadastrados em cards.
+- Funcionamento da página não encontrada.
 Como executar o projeto
 Instale as dependências:
 npm install
