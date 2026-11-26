@@ -20,17 +20,6 @@ function Cadastro({ adicionarRegistro }) {
 
         event.preventDefault();
 
-        // Verifica se todos os campos foram preenchidos.
-        if (
-            nome.trim() === "" ||
-            idade === "" ||
-            especie === "" ||
-            tutor.trim() === ""
-        ) {
-            alert("Preencha todos os campos!");
-            return;
-        }
-
         // Verifica se a idade é maior que zero.
         if (Number(idade) <= 0) {
             setErroIdade("A idade deve ser maior que zero.");
@@ -65,27 +54,33 @@ function Cadastro({ adicionarRegistro }) {
             <form onSubmit={salvarPet}>
 
                 <div className="campo">
-                    <label>Nome do pet:</label>
+                    <label htmlFor="nome">Nome do pet:</label>
 
                     <input
+                        id="nome"
                         type="text"
                         value={nome}
                         onChange={(event) => setNome(event.target.value)}
                         placeholder="Digite o nome do pet"
+                        required
                     />
                 </div>
 
                 <div className="campo">
-                    <label>Idade (anos):</label>
+                    <label htmlFor="idade">Idade (anos):</label>
 
                     <input
+                        id="idade"
                         type="number"
+                        min="1"
+                        step="1"
                         value={idade}
                         onChange={(event) => {
                             setIdade(event.target.value);
                             setErroIdade("");
                         }}
                         placeholder="Digite a idade"
+                        required
                     />
 
                     {erroIdade && (
@@ -94,11 +89,13 @@ function Cadastro({ adicionarRegistro }) {
                 </div>
 
                 <div className="campo">
-                    <label>Espécie:</label>
+                    <label htmlFor="especie">Espécie:</label>
 
                     <select
+                        id="especie"
                         value={especie}
                         onChange={(event) => setEspecie(event.target.value)}
+                        required
                     >
                         <option value="">Selecione a espécie</option>
                         <option value="Cão">Cão</option>
@@ -108,13 +105,15 @@ function Cadastro({ adicionarRegistro }) {
                 </div>
 
                 <div className="campo">
-                    <label>Tutor:</label>
+                    <label htmlFor="tutor">Tutor:</label>
 
                     <input
+                        id="tutor"
                         type="text"
                         value={tutor}
                         onChange={(event) => setTutor(event.target.value)}
                         placeholder="Digite o nome do tutor"
+                        required
                     />
                 </div>
 
