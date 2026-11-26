@@ -1,7 +1,8 @@
-
 import { Link, useLocation } from "react-router-dom";
 
 function NaoEncontrada() {
+
+    // useLocation identifica o endereço acessado pelo usuário.
     const localizacao = useLocation();
 
     return (
@@ -10,6 +11,7 @@ function NaoEncontrada() {
 
             <p>O caminho {localizacao.pathname} não existe.</p>
 
+            {/* Link permite retornar para a página inicial. */}
             <Link to="/">Voltar para Home</Link>
         </div>
     );

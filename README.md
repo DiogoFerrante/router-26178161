@@ -1,16 +1,111 @@
-# React + Vite
+# Pet shop — Diogo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de gerenciamento de pets desenvolvido com React e React Router para a atividade acadêmica de Desenvolvimento Web.
 
-Currently, two official plugins are available:
+## Identificação
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Aluno:** Diogo Antonio Ferrante
+- **RA:** 26178161
+- **Curso:** Análise e Desenvolvimento de Sistemas
+- **Instituição:** SENAI
 
-## React Compiler
+## Cálculos do RA
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+As características do projeto foram definidas conforme os cálculos do RA 26178161.
 
-## Expanding the ESLint configuration
+### A — Tema do projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dois últimos dígitos: 61
+
+61 % 20 = 1
+
+Tema escolhido: Pet shop.
+
+### B — Campo numérico
+
+Antepenúltimo dígito: 1
+
+Regra escolhida: campo numérico maior que zero.
+
+Campo utilizado: idade do pet.
+
+### C — Organização dos registros
+
+Soma dos dígitos do RA:
+
+2 + 6 + 1 + 7 + 8 + 1 + 6 + 1 = 32
+
+32 % 6 = 2
+
+Organização escolhida: cards em grade utilizando CSS Grid.
+
+### D — Navegação
+
+Quarto dígito contado do final: 8
+
+8 % 4 = 0
+
+Navegação escolhida: Navbar horizontal no topo, com links centralizados.
+
+### Cor principal
+
+Últimos três dígitos: 161
+
+161 % 360 = 161
+
+Cor escolhida: hsl(161, 60%, 35%).
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- Vite
+- React Router DOM
+- HTML
+- CSS
+
+## Funcionalidades
+
+- Página inicial com quantidade de pets cadastrados.
+- Cadastro de novos pets.
+- Validação da idade maior que zero.
+- Seleção da espécie do animal.
+- Visualização dos pets em cards.
+- Navegação entre páginas com React Router.
+- Página de erro para rotas inexistentes.
+
+## Estrutura do projeto
+
+```text
+src/
+├── components/
+│   ├── Navbar.jsx
+│   └── Rodape.jsx
+├── pages/
+│   ├── Cadastro.jsx
+│   ├── Home.jsx
+│   ├── NaoEncontrada.jsx
+│   └── Visualizacao.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
+
+Rotas
+Rota	Descrição
+/	Página inicial
+/pets/novo	Cadastro de pets
+/pets	Visualização dos pets
+*	Página não encontrada
+
+Como executar o projeto
+Instale as dependências:
+npm install
+
+
+Inicie o servidor:
+npm run dev
+
+
+Acesse o endereço apresentado no terminal, normalmente:
+
+http://localhost:5173/

@@ -1,5 +1,7 @@
 function Home({ quantidade }) {
 
+    // Recebe do App.jsx a quantidade atual de pets cadastrados.
+
     return (
         <div>
             <h1>Pet shop — Diogo</h1>
